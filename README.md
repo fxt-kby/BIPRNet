@@ -12,6 +12,7 @@ Polarization Image Dehazing: Data Synthesis and Bidirectional Intensity–Polari
 
 ## 🔥 News
 
+- **2026-11-30:** Video results are shown below the image results.
 - **2026-10-12:** Repository initialized. Code and data will be released upon acceptance.
 
 ## 1. PolHaze
@@ -36,6 +37,43 @@ Real haze:
   <img width="100%" src="figs/real.png">
 </p>
 
+## 3. Video results
+
+Each clip shows the hazy input on the left and the restored result on the right.
+
+Polarization video:
+
+<table>
+<tr>
+<td width="50%" align="center">Road driving</td>
+<td width="50%" align="center">Campus road</td>
+</tr>
+<tr>
+<td width="50%"><video src="https://github.com/user-attachments/assets/45e85d8c-7246-4c78-88f9-eb7488456498" width="100%" controls></video></td>
+<td width="50%"><video src="https://github.com/user-attachments/assets/3d790166-2a3d-41e8-af7c-f0522bab6e24" width="100%" controls></video></td>
+</tr>
+</table>
+
+Real RGB video, without polarization:
+
+Hillside road
+
+<p align="center">
+  <video src="https://github.com/user-attachments/assets/88c400a4-fe77-42ee-a583-840eea058eeb" width="100%" controls></video>
+</p>
+
+Residential roads
+
+<p align="center">
+  <video src="https://github.com/user-attachments/assets/fb14e51b-b918-4e02-9dd5-c4accc208c24" width="100%" controls></video>
+</p>
+
+Pine trail
+
+<p align="center">
+  <video src="https://github.com/user-attachments/assets/abb0e936-ec89-4bb7-b345-6ac51e6d833d" width="100%" controls></video>
+</p>
+
 ## 🚀 Code
 
 To be released upon acceptance, in the same two parts.
@@ -54,6 +92,7 @@ To be released upon acceptance, in the same two parts.
 
 ```text
 figs/        # figures
+videos/      # video results
 polhaze/     # dataset and synthesis
 biprnet/     # network, training, and inference
 ```
