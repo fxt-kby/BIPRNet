@@ -41,18 +41,15 @@ Real haze:
 
 Each clip shows the hazy input on the left and the restored result on the right.
 
-Polarization video:
+Simulated polarization video. The haze in these two clips is synthesized, not captured from a real hazy scene.
 
-<table>
-<tr>
-<td width="50%" align="center">Road driving</td>
-<td width="50%" align="center">Campus road</td>
-</tr>
-<tr>
-<td width="50%"><video src="https://github.com/user-attachments/assets/45e85d8c-7246-4c78-88f9-eb7488456498" width="100%" controls></video></td>
-<td width="50%"><video src="https://github.com/user-attachments/assets/3d790166-2a3d-41e8-af7c-f0522bab6e24" width="100%" controls></video></td>
-</tr>
-</table>
+Road driving
+
+https://github.com/user-attachments/assets/45e85d8c-7246-4c78-88f9-eb7488456498
+
+Campus road
+
+https://github.com/user-attachments/assets/3d790166-2a3d-41e8-af7c-f0522bab6e24
 
 Real RGB video, without polarization:
 
