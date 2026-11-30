@@ -60,10 +60,6 @@ Hillside road
 
 https://github.com/user-attachments/assets/a012958d-5293-48fa-a531-a4160ea2a4bd
 
-Residential roads
-
-https://github.com/user-attachments/assets/f3d24a0e-83b9-4a2f-aa6c-2373a32a2a1f
-
 Pine trail
 
 https://github.com/user-attachments/assets/186b7035-399a-49f3-a2e2-8402ccc9fc55
