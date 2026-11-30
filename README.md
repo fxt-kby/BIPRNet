@@ -58,21 +58,15 @@ Real RGB video, without polarization:
 
 Hillside road
 
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/5d181648-a655-46b4-b6f9-67b0fa8a4828" width="100%" controls></video>
-</p>
+https://github.com/user-attachments/assets/a012958d-5293-48fa-a531-a4160ea2a4bd
 
 Residential roads
 
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/5fdcf461-80de-47c1-9032-6888bd7937ec" width="100%" controls></video>
-</p>
+https://github.com/user-attachments/assets/f3d24a0e-83b9-4a2f-aa6c-2373a32a2a1f
 
 Pine trail
 
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/d70100de-d2cd-4ade-9ad2-867e5c149c28" width="100%" controls></video>
-</p>
+https://github.com/user-attachments/assets/186b7035-399a-49f3-a2e2-8402ccc9fc55
 
 ## 🚀 Code
 
