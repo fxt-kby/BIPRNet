@@ -12,8 +12,7 @@ Polarization Image Dehazing: Data Synthesis and Bidirectional Intensity–Polari
 
 ## 🔥 News
 
-- **2026-11-30:** Video results are shown below the image results.
-- **2026-10-12:** Repository initialized. Code and data will be released upon acceptance.
+- **2026-11-30:** Repository initialized. Code and data will be released upon acceptance.
 
 ## 1. PolHaze
 
@@ -41,25 +40,41 @@ Real haze:
 
 Each clip shows the hazy input on the left and the restored result on the right.
 
-Simulated polarization video. The haze in these two clips is synthesized, not captured from a real hazy scene.
+Simulated polarization video results.
 
 Road driving
 
-https://github.com/user-attachments/assets/45e85d8c-7246-4c78-88f9-eb7488456498
+<table align="center" width="640">
+<tr><td width="640">
+<video src="https://github.com/user-attachments/assets/45e85d8c-7246-4c78-88f9-eb7488456498" width="640" controls></video>
+</td></tr>
+</table>
 
 Campus road
 
-https://github.com/user-attachments/assets/3d790166-2a3d-41e8-af7c-f0522bab6e24
+<table align="center" width="640">
+<tr><td width="640">
+<video src="https://github.com/user-attachments/assets/3d790166-2a3d-41e8-af7c-f0522bab6e24" width="640" controls></video>
+</td></tr>
+</table>
 
 Real RGB video, without polarization:
 
 Hillside road
 
-https://github.com/user-attachments/assets/a012958d-5293-48fa-a531-a4160ea2a4bd
+<table align="center" width="640">
+<tr><td width="640">
+<video src="https://github.com/user-attachments/assets/a012958d-5293-48fa-a531-a4160ea2a4bd" width="640" controls></video>
+</td></tr>
+</table>
 
 Pine trail
 
-https://github.com/user-attachments/assets/186b7035-399a-49f3-a2e2-8402ccc9fc55
+<table align="center" width="640">
+<tr><td width="640">
+<video src="https://github.com/user-attachments/assets/186b7035-399a-49f3-a2e2-8402ccc9fc55" width="640" controls></video>
+</td></tr>
+</table>
 
 ## 🚀 Code
 
